@@ -1,0 +1,8 @@
+7
+Jane 15 cents in AU$
+Joe 82 cents in EUR
+Jane 45 cents in AU$
+Alice 12 cents in US$
+Jane 15 cents in US$
+Joe 22 cents in EUR
+Bob 82 cents in AU$
